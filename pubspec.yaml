@@ -1,0 +1,47 @@
+name: elderly_med_reminder_new
+description: "Elderly Medication Reminder App with Interaction Checker"
+publish_to: 'none' # Prevent accidental pub.dev publishing
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Notifications & background services
+  flutter_local_notifications: ^17.1.2
+  timezone: ^0.9.3
+
+  # HTTP requests
+  http: ^1.2.0
+  fluttertoast: ^8.2.4
+  audioplayers: ^5.2.1
+
+  # Updated workmanager to a modern version compatible with Flutter v2 embedding
+  workmanager: ^0.9.0+3
+  # Upgrade supabase_flutter to v2 to get newer plugin dependencies (sign_in_with_apple compatible)
+  supabase_flutter: ^2.10.3
+  # Ensure the Android sign_in_with_apple plugin uses a migrated version
+  sign_in_with_apple: ^7.0.1
+
+  # Cupertino Icons for iOS styling
+  cupertino_icons: ^1.0.8
+  # Use url_launcher instead of flutter_sms to open the platform SMS composer
+  url_launcher: ^6.1.12
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  shared_preferences: ^2.2.2
+
+flutter:
+  uses-material-design: true
+
+  # Local assets
+  assets:
+    - assets/local_interactions.json
+    - assets/audio/alarm.mp3

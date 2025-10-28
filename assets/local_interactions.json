@@ -1,0 +1,262 @@
+[
+  {
+    "medicines": ["aspirin", "warfarin"],
+    "description": "Increased risk of bleeding when aspirin is combined with warfarin.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["simvastatin", "grapefruit juice"],
+    "description": "Grapefruit juice increases simvastatin levels and risk of muscle toxicity.",
+    "severity": "Moderate"
+  },
+  {
+    "medicines": ["lisinopril", "potassium chloride"],
+    "description": "May increase serum potassium leading to hyperkalemia.",
+    "severity": "Moderate"
+  },
+  {
+    "medicines": ["metformin", "alcohol"],
+    "description": "Alcohol increases the risk of lactic acidosis in patients taking metformin.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["ibuprofen", "naproxen"],
+    "description": "Combining two NSAIDs increases gastrointestinal bleeding risk.",
+    "severity": "Moderate"
+  },
+  {
+    "medicines": ["clopidogrel", "omeprazole"],
+    "description": "Omeprazole may reduce the antiplatelet effect of clopidogrel.",
+    "severity": "Moderate"
+  },
+  {
+    "medicines": ["digoxin", "verapamil"],
+    "description": "Verapamil increases digoxin levels and risk of toxicity.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["sertraline", "tramadol"],
+    "description": "Risk of serotonin syndrome when sertraline is combined with tramadol.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["fluoxetine", "linezolid"],
+    "description": "Increased risk of serotonin syndrome when SSRIs are combined with MAO inhibitors like linezolid.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["amiodarone", "warfarin"],
+    "description": "Amiodarone increases warfarin levels and bleeding risk.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["furosemide", "lithium"],
+    "description": "Loop diuretics reduce lithium clearance, increasing toxicity risk.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["rifampin", "oral contraceptives"],
+    "description": "Rifampin reduces effectiveness of hormonal contraceptives.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["phenytoin", "doxycycline"],
+    "description": "Phenytoin may reduce doxycycline effectiveness.",
+    "severity": "Moderate"
+  },
+  {
+    "medicines": ["ciprofloxacin", "theophylline"],
+    "description": "Ciprofloxacin increases theophylline concentration leading to toxicity.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["fluconazole", "warfarin"],
+    "description": "Fluconazole increases warfarin blood levels, enhancing bleeding risk.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["ketoconazole", "simvastatin"],
+    "description": "Increased risk of rhabdomyolysis due to raised simvastatin levels.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["erythromycin", "theophylline"],
+    "description": "Erythromycin increases serum theophylline concentration.",
+    "severity": "Moderate"
+  },
+  {
+    "medicines": ["spironolactone", "potassium supplements"],
+    "description": "Increases risk of hyperkalemia.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["furosemide", "gentamicin"],
+    "description": "Enhanced risk of ototoxicity and nephrotoxicity.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["isoniazid", "phenytoin"],
+    "description": "Isoniazid increases phenytoin levels and risk of toxicity.",
+    "severity": "Moderate"
+  },
+  {
+    "medicines": ["methotrexate", "trimethoprim"],
+    "description": "Increased risk of bone marrow suppression and nephrotoxicity.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["allopurinol", "azathioprine"],
+    "description": "Allopurinol increases azathioprine toxicity risk.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["levodopa", "haloperidol"],
+    "description": "Haloperidol may reduce the effectiveness of levodopa.",
+    "severity": "Moderate"
+  },
+  {
+    "medicines": ["captopril", "furosemide"],
+    "description": "Enhanced antihypertensive effect causing hypotension.",
+    "severity": "Minor"
+  },
+  {
+    "medicines": ["enalapril", "lithium"],
+    "description": "ACE inhibitors increase lithium toxicity risk.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["diazepam", "alcohol"],
+    "description": "Combined CNS depressant effects lead to sedation and respiratory depression.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["insulin", "metoprolol"],
+    "description": "Beta blockers may mask symptoms of hypoglycemia.",
+    "severity": "Moderate"
+  },
+  {
+    "medicines": ["nitroglycerin", "sildenafil"],
+    "description": "Severe hypotension may occur due to vasodilatory effects.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["carbamazepine", "erythromycin"],
+    "description": "Erythromycin increases carbamazepine levels, leading to toxicity.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["cimetidine", "warfarin"],
+    "description": "Cimetidine increases warfarin concentration and bleeding risk.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["chlorpromazine", "levodopa"],
+    "description": "Chlorpromazine antagonizes levodopa’s therapeutic effect.",
+    "severity": "Moderate"
+  },
+  {
+    "medicines": ["valproate", "lamotrigine"],
+    "description": "Valproate increases lamotrigine levels, risk of rash or toxicity.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["prednisone", "insulin"],
+    "description": "Glucocorticoids may increase blood sugar and reduce insulin efficacy.",
+    "severity": "Moderate"
+  },
+  {
+    "medicines": ["azithromycin", "amiodarone"],
+    "description": "Increased risk of QT prolongation and cardiac arrhythmias.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["clarithromycin", "simvastatin"],
+    "description": "Increased simvastatin levels causing rhabdomyolysis risk.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["rifampin", "warfarin"],
+    "description": "Rifampin reduces warfarin levels, decreasing anticoagulant effect.",
+    "severity": "Moderate"
+  },
+  {
+    "medicines": ["paracetamol", "alcohol"],
+    "description": "Chronic alcohol use increases risk of liver toxicity with paracetamol.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["clozapine", "fluvoxamine"],
+    "description": "Fluvoxamine increases clozapine levels and toxicity risk.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["omeprazole", "methotrexate"],
+    "description": "Omeprazole delays methotrexate clearance increasing toxicity.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["amitriptyline", "fluoxetine"],
+    "description": "Fluoxetine increases amitriptyline levels and serotonin syndrome risk.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["cyclosporine", "ketoconazole"],
+    "description": "Ketoconazole increases cyclosporine levels and nephrotoxicity risk.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["theophylline", "phenytoin"],
+    "description": "Phenytoin increases metabolism of theophylline reducing its effect.",
+    "severity": "Moderate"
+  },
+  {
+    "medicines": ["isoniazid", "rifampin"],
+    "description": "Increased risk of hepatotoxicity when used together.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["atenolol", "verapamil"],
+    "description": "Risk of bradycardia and heart block due to additive cardiac effects.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["sodium bicarbonate", "aspirin"],
+    "description": "Bicarbonate may reduce aspirin absorption and effectiveness.",
+    "severity": "Minor"
+  },
+  {
+    "medicines": ["paroxetine", "tramadol"],
+    "description": "Increased risk of serotonin syndrome.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["chlorthalidone", "lithium"],
+    "description": "Thiazide diuretics reduce lithium excretion leading to toxicity.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["amoxicillin", "methotrexate"],
+    "description": "Amoxicillin reduces methotrexate clearance, increasing toxicity risk.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["fexofenadine", "grapefruit juice"],
+    "description": "Grapefruit juice reduces fexofenadine absorption.",
+    "severity": "Minor"
+  },
+  {
+    "medicines": ["clopidogrel", "fluoxetine"],
+    "description": "Fluoxetine inhibits clopidogrel activation reducing efficacy.",
+    "severity": "Moderate"
+  },
+  {
+    "medicines": ["azathioprine", "allopurinol"],
+    "description": "Allopurinol inhibits azathioprine metabolism increasing toxicity risk.",
+    "severity": "Major"
+  },
+  {
+    "medicines": ["ciprofloxacin", "tizanidine"],
+    "description": "Ciprofloxacin increases tizanidine concentration causing hypotension.",
+    "severity": "Major"
+  }
+]
